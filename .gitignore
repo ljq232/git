@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.tmp
+*.log
+.preview-profile-*/
+preview-*.png
